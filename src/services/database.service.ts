@@ -18,7 +18,7 @@ class DatabaseService {
         });
 
         this.client = new MongoClient(envConfig.mongoUri);
-        this.dbMongo = this.client.db();
+        this.dbMongo = this.client.db(`${envConfig.dbName}`);
     }
 
     async connect() {
